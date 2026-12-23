@@ -29,7 +29,7 @@ def first_url(data, pattern):
 
 
 def ebay_search(dg):
-    """eBay Search: Scrape eBay search results including listings, prices, sellers, filters, categories, and pagination."""
+    """eBay Search: Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL."""
     return dg.call(
         "ebay-search",
         query="macbook pro",

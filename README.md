@@ -8,7 +8,7 @@ Scrape eBay with a JSON API. This repo has working Python examples for DataGuru'
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [eBay Search](#ebay-search) | Scrape eBay search results including listings, prices, sellers, filters, categories, and pagination. | $0.0013 | [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/) |
+| [eBay Search](#ebay-search) | Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL. | $0.0013 | [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/) |
 | [eBay Product Details](#ebay-product-details) | Scrape eBay product details, price, condition, seller feedback, specifications, shipping, and return policies. | $0.0013 | [https://dataguru.cc/apis/ebay-product-details/](https://dataguru.cc/apis/ebay-product-details/) |
 
 ## Quick start
@@ -41,7 +41,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 
 ### eBay Search
 
-Scrape eBay search results including listings, prices, sellers, filters, categories, and pagination.
+Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
 - Price: $0.0013 per successful request ($1.30 per 1,000)
@@ -51,10 +51,11 @@ Scrape eBay search results including listings, prices, sellers, filters, categor
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
-| `query` | string | yes | Search query or full eBay search URL (e.g. 'macbook pro' or 'https://www.ebay.com/sch/i.html?_nkw=macbook+pro'). |
+| `limit` | integer | no | Maximum number of listings to return (1-60). One eBay results page holds up to 60. Default: `60`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
+| `query` | string | yes | Search query or full eBay search/browse URL (e.g. 'macbook pro' or 'https://www.ebay.com/b/...'). |
 
-**Response fields:** `search_metadata`, `search_information`, `search_results`, `popular_filters`, `categories`, `related_searches`, `inline_results`, `pagination`, plus `_metadata`
+**Response fields:** `error`, `search_metadata`, `search_information`, `search_results`, `popular_filters`, `categories`, `related_searches`, `inline_results`, `pagination`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/ebay/search" \
@@ -369,10 +370,10 @@ The examples find the `product_url` with [eBay Search](#ebay-search) first, then
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `location` | string | no | Two-letter country code to localise results (e.g. US). Default: `US`. |
+| `location` | string | no | Two-letter country code to localise results (e.g. US, SG). UK is accepted and mapped to GB. Default: `US`. |
 | `product_url` | string | yes | Full eBay Product URL or Item ID (e.g. 168130314813 or https://www.ebay.com/itm/168130314813). |
 
-**Response fields:** `title`, `itemId`, `product_category`, `seller`, `likes`, `price`, `extracted_price`, `listing_lifecycle`, `condition`, `condition_snippet`, `is_buy_it_now`, `buy_it_now_link`, `availability`, `main_image`, `images`, `shipping_details`, `return_details`, `payment_methods`, `extensions`, `specifications`, `upc`, `item_description_from_seller`, `product`, `about_seller`, `sections`, `sold_out`, plus `_metadata`
+**Response fields:** `error`, `itemId`, `product_url`, `product_results`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/ebay/products/details" \
