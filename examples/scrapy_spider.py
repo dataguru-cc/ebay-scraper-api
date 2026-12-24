@@ -1,8 +1,8 @@
 """eBay scraper API: Scrapy spider example.
 
 Runs DataGuru's eBay APIs and prints the JSON they return:
-  - eBay Search: $0.0013 per successful request ($1.30 per 1,000)
-  - eBay Product Details: $0.0013 per successful request ($1.30 per 1,000)
+  - eBay Search: $0.035 per request ($35.00 per 1,000)
+  - eBay Product Details: $0.0044 per successful request ($4.40 per 1,000)
 
 Setup:
     pip install -r requirements.txt

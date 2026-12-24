@@ -2,14 +2,14 @@
 
 Scrape eBay with a JSON API. This repo has working Python examples for DataGuru's eBay scraper APIs: eBay Search and eBay Product Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0013 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0044 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## eBay APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [eBay Search](#ebay-search) | Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL. | $0.0013 | [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/) |
-| [eBay Product Details](#ebay-product-details) | Scrape eBay product details, price, condition, seller feedback, specifications, shipping, and return policies. | $0.0013 | [https://dataguru.cc/apis/ebay-product-details/](https://dataguru.cc/apis/ebay-product-details/) |
+| [eBay Search](#ebay-search) | Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL. | $0.035 | [https://dataguru.cc/apis/ebay-search/](https://dataguru.cc/apis/ebay-search/) |
+| [eBay Product Details](#ebay-product-details) | Scrape eBay product details, price, condition, seller feedback, specifications, shipping, and return policies. | $0.0044 | [https://dataguru.cc/apis/ebay-product-details/](https://dataguru.cc/apis/ebay-product-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape eBay search results including listings, prices, conditions, filters, categories, related searches, and pagination. Accepts a keyword or an eBay search or category browse URL.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
-- Price: $0.0013 per successful request ($1.30 per 1,000)
+- Price: $0.035 per request ($35.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ebay-search/
 - Documentation: https://dataguru.cc/documentation/ebay-search/
@@ -361,7 +361,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape eBay product details, price, condition, seller feedback, specifications, shipping, and return policies.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/products/details`
-- Price: $0.0013 per successful request ($1.30 per 1,000)
+- Price: $0.0044 per successful request ($4.40 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ebay-product-details/
 - Documentation: https://dataguru.cc/documentation/ebay-product-details/
