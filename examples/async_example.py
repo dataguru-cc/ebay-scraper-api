@@ -1,8 +1,8 @@
 """eBay scraper API: asyncio + httpx example.
 
 Runs DataGuru's eBay APIs and prints the JSON they return:
-  - eBay Search: $0.035 per request ($35.00 per 1,000)
-  - eBay Product Details: $0.0044 per successful request ($4.40 per 1,000)
+  - eBay Search: $0.027 per successful request ($27.00 per 1,000)
+  - eBay Product Details: $0.0036 per successful request ($3.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
