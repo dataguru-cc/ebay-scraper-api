@@ -45,7 +45,7 @@ Scrape eBay search results including listings, prices, conditions, filters, cate
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/search`
 - Price: $0.027 per successful request ($27.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ebay-search/
 - Documentation: https://dataguru.cc/documentation/ebay-search/
 
@@ -362,7 +362,7 @@ Scrape eBay product details, price, condition, seller feedback, specifications, 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/ebay/products/details`
 - Price: $0.0036 per successful request ($3.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/ebay-product-details/
 - Documentation: https://dataguru.cc/documentation/ebay-product-details/
 
