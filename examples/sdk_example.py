@@ -1,8 +1,8 @@
 """eBay scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's eBay APIs and prints the JSON they return:
-  - eBay Search: $0.027 per successful request ($27.00 per 1,000)
-  - eBay Product Details: $0.0036 per successful request ($3.60 per 1,000)
+  - eBay Search: $0.0026 per successful request ($2.60 per 1,000)
+  - eBay Product Details: $0.0012 per successful request ($1.20 per 1,000)
 
 Setup:
     pip install -r requirements.txt
